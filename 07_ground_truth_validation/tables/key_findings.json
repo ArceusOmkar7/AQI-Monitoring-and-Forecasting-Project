@@ -1,0 +1,103 @@
+{
+  "station_distance_from_bhayli_km": 9.8,
+  "ground_days_with_aqi": 288,
+  "ground_period": [
+    "2026-01-30",
+    "2026-12-10"
+  ],
+  "computed_vs_bulletin": {
+    "n_days": 245,
+    "pearson_r": 0.936,
+    "mean_diff": 1.8,
+    "MAE": 6.8,
+    "same_category_%": 86.1
+  },
+  "co_label_ppb_until": "2026-12-07 23:00:00",
+  "co_label_ugm3_from": "2026-12-08 00:00:00",
+  "co_hours_with_both_labels": 0,
+  "unit_argument": "CO of ~2 ppb is physically impossible (ambient CO is hundreds of ppb); values are mg/m3. No jump across the switch.",
+  "cams_vs_ground": {
+    "PM2.5 ug/m3": {
+      "ground_mean": 44.78,
+      "cams_mean": 29.38,
+      "pearson_r": 0.77
+    },
+    "PM10 ug/m3": {
+      "ground_mean": 88.43,
+      "cams_mean": 41.92,
+      "pearson_r": 0.57
+    },
+    "NO2 ug/m3": {
+      "ground_mean": 11.22,
+      "cams_mean": 17.9,
+      "pearson_r": 0.41
+    },
+    "SO2 ug/m3": {
+      "ground_mean": 7.25,
+      "cams_mean": 11.11,
+      "pearson_r": 0.16
+    },
+    "CO 8-h max mg/m3": {
+      "ground_mean": 1.98,
+      "cams_mean": 0.47,
+      "pearson_r": 0.4
+    },
+    "O3 8-h max ug/m3": {
+      "ground_mean": 6.52,
+      "cams_mean": 121.28,
+      "pearson_r": 0.59
+    },
+    "AQI": {
+      "ground_mean": 105.83,
+      "cams_mean": 136.48,
+      "pearson_r": 0.59
+    }
+  },
+  "prominent_pollutant_days": {
+    "ground (Bapunagar)": {
+      "co": 159,
+      "o3": 0,
+      "pm10": 78,
+      "pm2_5": 51
+    },
+    "CPCB bulletin": {
+      "co": 124,
+      "o3": 0,
+      "pm10": 89,
+      "pm2_5": 52
+    },
+    "CAMS 2026": {
+      "co": 0,
+      "o3": 339,
+      "pm10": 1,
+      "pm2_5": 7
+    }
+  },
+  "level_check_ug_m3": {
+    "NAMP 2017-21 (manual stations, mean)": {
+      "NO2": 22.0,
+      "PM10": 125.9,
+      "PM2.5": 38.0,
+      "SO2": 17.0
+    },
+    "CAMS 2023-25 (Bhayli)": {
+      "NO2": 19.4,
+      "PM10": 48.2,
+      "PM2.5": 31.2,
+      "SO2": 11.9
+    },
+    "Ground 2026 (Bapunagar)": {
+      "NO2": 11.2,
+      "PM10": 88.4,
+      "PM2.5": 44.8,
+      "SO2": 7.2
+    }
+  },
+  "era5_bhayli_vs_team_citycentre_r": {
+    "temp": 0.96,
+    "rh": 0.974,
+    "wind": 0.942
+  },
+  "blh_corr_with_ground_aqi": -0.421,
+  "blh_corr_with_cams_aqi": -0.216
+}

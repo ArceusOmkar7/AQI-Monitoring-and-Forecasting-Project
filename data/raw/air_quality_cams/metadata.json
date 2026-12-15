@@ -1,0 +1,30 @@
+{
+  "latitude": 22.300003,
+  "longitude": 73.100006,
+  "elevation": 32.0,
+  "timezone": "Asia/Kolkata",
+  "units": {
+    "time": "iso8601",
+    "pm10": "μg/m³",
+    "pm2_5": "μg/m³",
+    "carbon_monoxide": "μg/m³",
+    "nitrogen_dioxide": "μg/m³",
+    "sulphur_dioxide": "μg/m³",
+    "ozone": "μg/m³",
+    "dust": "μg/m³",
+    "aerosol_optical_depth": ""
+  },
+  "source": "CAMS global atmospheric composition forecasts/analysis (ECMWF, Copernicus) served by Open-Meteo Air Quality API",
+  "url": "https://air-quality-api.open-meteo.com/v1/air-quality",
+  "requested_point": [
+    22.2905,
+    73.127
+  ],
+  "site": "Bhayli, Vadodara, Gujarat",
+  "grid_resolution": "~0.4 deg (~45 km)",
+  "downloaded_on": "2026-12-15",
+  "period": [
+    "2022-08-05",
+    "2026-12-14"
+  ]
+}

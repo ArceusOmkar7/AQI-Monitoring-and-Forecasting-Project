@@ -1,0 +1,10 @@
+model,MAE,RMSE,R2,MAPE_%,bias,cat_accuracy,cat_precision_macro,cat_recall_macro,cat_f1_macro,cat_precision_weighted,cat_f1_weighted,cat_within_1,n
+Compact Ridge (stage-1 + recent ground),18.006,32.07,0.191,14.795,-3.723,0.735,0.382,0.393,0.374,0.766,0.725,0.993,4320
+Ridge-MOS + BLH (ablation),18.843,31.541,0.218,15.715,-4.511,0.751,0.373,0.389,0.379,0.735,0.741,0.992,4320
+Ridge-MOS (stage-1 + ground + weather),19.337,31.819,0.204,16.271,-4.316,0.727,0.362,0.378,0.367,0.717,0.718,0.993,4320
+LightGBM-MOS (stage-1 + ground + weather),19.95,33.309,0.127,16.416,-2.327,0.722,0.36,0.372,0.365,0.711,0.715,0.993,4320
+Linear bias correction of stage-1,20.015,33.092,0.139,17.172,0.228,0.716,0.378,0.385,0.364,0.761,0.705,0.993,4320
+Ridge-MOS without live ground data,21.392,33.508,0.117,18.609,-1.85,0.681,0.341,0.355,0.345,0.677,0.674,0.992,4320
+Ground mean of training months,23.856,36.93,-0.073,21.279,0.191,0.392,0.098,0.25,0.141,0.154,0.221,0.993,4320
+Ground persistence (value at t-4),24.868,42.074,-0.392,21.116,-1.644,0.621,0.33,0.331,0.329,0.627,0.622,0.975,4320
+Raw stage-1 forecast (uncalibrated),40.577,50.989,-1.045,39.18,27.867,0.631,0.289,0.274,0.262,0.734,0.633,0.99,4320

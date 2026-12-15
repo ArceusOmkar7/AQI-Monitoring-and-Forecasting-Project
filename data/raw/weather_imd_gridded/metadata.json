@@ -1,0 +1,26 @@
+{
+  "provider": "India Meteorological Department, Pune (imdpune.gov.in)",
+  "access": "imdlib 0.4.0",
+  "point": [
+    22.2905,
+    73.127
+  ],
+  "interpolation": "bilinear",
+  "products": {
+    "2022": "IMD final gridded archive (rain 0.25 deg, temperature 1.0 deg)",
+    "2023": "IMD final gridded archive (rain 0.25 deg, temperature 1.0 deg)",
+    "2024": "IMD final gridded archive (rain 0.25 deg, temperature 1.0 deg)",
+    "2025": "IMD final gridded archive (rain 0.25 deg, temperature 1.0 deg)",
+    "2026": "IMD real-time gridded (rain 0.25 deg, temperature 0.5 deg)"
+  },
+  "period": [
+    "2022-08-05",
+    "2026-12-13"
+  ],
+  "non_missing_days": {
+    "rain_mm": 1588,
+    "tmax_c": 1592,
+    "tmin_c": 1592
+  },
+  "downloaded_on": "2026-12-14"
+}

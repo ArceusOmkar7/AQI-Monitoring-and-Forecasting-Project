@@ -1,0 +1,22 @@
+{
+  "source": "ERA5 / ERA5-Land reanalysis (ECMWF, Copernicus C3S) via Open-Meteo Historical Weather API",
+  "url": "https://archive-api.open-meteo.com/v1/archive",
+  "units": {
+    "time": "iso8601",
+    "temperature_2m": "°C",
+    "relative_humidity_2m": "%",
+    "dew_point_2m": "°C",
+    "precipitation": "mm",
+    "surface_pressure": "hPa",
+    "cloud_cover": "%",
+    "wind_speed_10m": "m/s",
+    "wind_direction_10m": "°",
+    "wind_gusts_10m": "m/s",
+    "shortwave_radiation": "W/m²"
+  },
+  "grid_point": [
+    22.319859,
+    73.15408
+  ],
+  "downloaded_on": "2026-12-15"
+}

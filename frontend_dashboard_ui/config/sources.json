@@ -1,0 +1,45 @@
+{
+  "_comment": "Real-time sources shown on the Live stations page. The dashboard only READS from these; it never writes to the backend. To add the team's own API later, fill in the 'team_api' entry and set enabled to true (see README.md).",
+  "sources": [
+    {
+      "id": "cpcb_datagov",
+      "name": "CPCB real-time AQI feed",
+      "provider": "Central Pollution Control Board via data.gov.in",
+      "station": "Bapunagar, Vadodara - Nexteng Enviro",
+      "station_match": "Bapunagar",
+      "lat": 22.320153,
+      "lon": 73.216285,
+      "type": "datagov_aqi",
+      "url": "https://api.data.gov.in/resource/3b01bcb8-0b14-4abf-b6f2-c1bfd384ba69",
+      "city_filter": "Vadodara",
+      "api_key_env": "DATA_GOV_IN_API_KEY",
+      "enabled": true
+    },
+    {
+      "id": "cpcb_openaq_archive",
+      "name": "CPCB station archive",
+      "provider": "CPCB data mirrored by the OpenAQ public archive (AWS S3)",
+      "station": "Bapunagar, Vadodara (OpenAQ location 6221294)",
+      "type": "backend_archive",
+      "note": "Read from the backend's processed file data/processed/ground_bapunagar_daily.csv (about 4 days behind real time).",
+      "enabled": true
+    },
+    {
+      "id": "team_api",
+      "name": "Team real-time API",
+      "provider": "To be provided by the KHJ230 team",
+      "station": "",
+      "type": "generic_json",
+      "url": "",
+      "api_key_env": "KHJ230_TEAM_API_KEY",
+      "field_map": {
+        "station": "station",
+        "timestamp": "last_update",
+        "aqi": "aqi",
+        "pm2_5": "pm2_5",
+        "pm10": "pm10"
+      },
+      "enabled": false
+    }
+  ]
+}

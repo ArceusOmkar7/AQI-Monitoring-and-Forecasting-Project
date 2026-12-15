@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bhayli Air · KHJ230 AQI forecast</title>
+<meta name="description" content="KHJ230: CPCB-calibrated 15-day AQI forecast, live stations, pollution drivers and data sources for Bhayli, Vadodara.">
+<link rel="preload" href="fonts/ChakraPetch-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23fff'/%3E%3Cline x1='3' y1='13' x2='13' y2='3' stroke='%230057ff' stroke-width='2.5'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#forecast" aria-label="Bhayli Air, KHJ230 home">
+    <span class="brand-mark">BHAYLI AIR<small>KHJ230 · VADODARA</small></span>
+    <svg class="slash" viewBox="0 0 26 26" aria-hidden="true"><line x1="3" y1="23" x2="23" y2="3"/></svg>
+  </a>
+  <nav class="tabs" aria-label="Sections">
+    <a href="#forecast" data-view="forecast">15-day forecast</a>
+    <a href="#live" data-view="live">Live stations</a>
+    <a href="#drivers" data-view="drivers">Drivers &amp; hotspots</a>
+    <a href="#data" data-view="data">Data &amp; EDA</a>
+  </nav>
+  <div class="status" id="status" aria-live="polite"><span class="muted">Reading backend outputs…</span></div>
+</header>
+
+<main id="main">
+  <section class="view" id="view-forecast" aria-labelledby="forecast-title"><div class="loading">Reading the latest forecast…</div></section>
+  <section class="view" id="view-live" aria-labelledby="live-title"><div class="loading">Contacting stations…</div></section>
+  <section class="view" id="view-drivers" aria-labelledby="drivers-title"><div class="loading">Reading driver evidence…</div></section>
+  <section class="view" id="view-data" aria-labelledby="data-title"><div class="loading">Reading the data catalogue…</div></section>
+  <footer>
+    <span>KHJ230 · AI-Based Air Pollution Monitoring, Prediction &amp; Environmental Remedy · School of Engineering and Technology</span>
+    <span>Read-only view of the backend pipeline outputs · CPCB AQI categories</span>
+  </footer>
+</main>
+
+<dialog class="zoom" id="zoom" aria-labelledby="zoom-title">
+  <div id="zoom-media"></div>
+  <div class="zbar"><div><b id="zoom-title"></b><div class="small muted" id="zoom-cap"></div></div>
+    <button class="btn" id="zoom-close" type="button">Close</button></div>
+</dialog>
+
+<script src="app.js" defer></script>
+</body>
+</html>

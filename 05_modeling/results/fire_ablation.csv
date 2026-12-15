@@ -1,0 +1,9 @@
+target,set,fires,MAE,RMSE,R2,cat_accuracy
+aqi,test,False,17.179,25.559,0.735,0.837
+aqi,test,True,17.472,25.847,0.729,0.835
+aqi,validation,False,13.035,17.56,0.819,0.858
+aqi,validation,True,13.009,17.566,0.819,0.858
+pm2_5,test,False,8.109,11.896,0.527,0.756
+pm2_5,test,True,8.091,11.911,0.526,0.76
+pm2_5,validation,False,9.229,12.741,0.484,0.743
+pm2_5,validation,True,9.264,12.779,0.482,0.743

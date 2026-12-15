@@ -1,0 +1,6 @@
+model,mean_MAE_LOMO_FWD
+Compact Ridge (stage-1 + recent ground),10.322
+Linear bias correction of stage-1,11.042
+LightGBM-MOS (stage-1 + ground + weather),12.273
+Ridge-MOS (stage-1 + ground + weather),12.299
+Ridge-MOS without live ground data,15.314

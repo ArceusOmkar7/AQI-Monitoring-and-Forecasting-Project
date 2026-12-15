@@ -1,0 +1,83 @@
+=== ground latency: 4 days ===
+building rows ...
+=== target: ground aqi ===
+LOMO
+                                    model    MAE   RMSE     R2   bias  cat_accuracy  cat_f1_macro  cat_precision_weighted    n
+  Compact Ridge (stage-1 + recent ground) 18.006 32.070  0.191 -3.723         0.735         0.374                   0.766 4320
+               Ridge-MOS + BLH (ablation) 18.843 31.541  0.218 -4.511         0.751         0.379                   0.735 4320
+   Ridge-MOS (stage-1 + ground + weather) 19.337 31.819  0.204 -4.316         0.727         0.367                   0.717 4320
+LightGBM-MOS (stage-1 + ground + weather) 19.950 33.309  0.127 -2.327         0.722         0.365                   0.711 4320
+        Linear bias correction of stage-1 20.015 33.092  0.139  0.228         0.716         0.364                   0.761 4320
+       Ridge-MOS without live ground data 21.392 33.508  0.117 -1.850         0.681         0.345                   0.677 4320
+           Ground mean of training months 23.856 36.930 -0.073  0.191         0.392         0.141                   0.154 4320
+        Ground persistence (value at t-4) 24.868 42.074 -0.392 -1.644         0.621         0.329                   0.627 4320
+      Raw stage-1 forecast (uncalibrated) 40.577 50.989 -1.045 27.867         0.631         0.262                   0.734 4320
+FWD
+                                    model    MAE   RMSE     R2   bias  cat_accuracy  cat_f1_macro  cat_precision_weighted    n
+  Compact Ridge (stage-1 + recent ground) 15.745 23.935  0.154 -9.315         0.772         0.496                   0.766 3105
+        Linear bias correction of stage-1 17.949 24.642  0.103  5.654         0.655         0.437                   0.763 3105
+        Ground persistence (value at t-4) 18.526 30.515 -0.375  0.336         0.657         0.430                   0.673 3105
+LightGBM-MOS (stage-1 + ground + weather) 23.030 38.816 -1.226 13.432         0.759         0.505                   0.806 3105
+           Ground mean of training months 23.773 30.525 -0.376 10.690         0.300         0.154                   0.090 3105
+   Ridge-MOS (stage-1 + ground + weather) 26.623 39.276 -1.279 14.058         0.554         0.279                   0.687 3105
+               Ridge-MOS + BLH (ablation) 28.527 41.395 -1.531 16.558         0.561         0.284                   0.730 3105
+      Raw stage-1 forecast (uncalibrated) 30.890 39.435 -1.297 20.112         0.671         0.336                   0.772 3105
+       Ridge-MOS without live ground data 41.439 51.105 -2.858 32.956         0.329         0.125                   0.618 3105
+selected: Compact Ridge (stage-1 + recent ground)
+model
+Compact Ridge (stage-1 + recent ground)      16.88
+Linear bias correction of stage-1            18.98
+LightGBM-MOS (stage-1 + ground + weather)    21.49
+Ridge-MOS (stage-1 + ground + weather)       22.98
+Ridge-MOS without live ground data           31.42
+Name: MAE, dtype: float64
+realistic (real weather forecasts):
+ h  MOS_MAE_real_NWP  MOS_R2_real_NWP  MOS_cat_acc_real_NWP  raw_stage1_MAE_real_NWP  MOS_MAE_oracle  MOS_R2_oracle
+ 1             17.87             0.20                  0.74                    40.96           17.60           0.22
+ 2             18.51             0.17                  0.74                    42.38           18.04           0.19
+ 3             18.70             0.17                  0.73                    43.29           18.04           0.19
+ 4             18.84             0.16                  0.73                    42.98           18.04           0.19
+ 5             18.31             0.16                  0.73                    43.03           17.93           0.19
+ 6             18.52             0.15                  0.72                    42.28           17.90           0.19
+ 7             18.17             0.18                  0.72                    42.29           18.14           0.19
+=== target: ground pm2_5 ===
+LOMO
+                                    model    MAE   RMSE     R2    bias  cat_accuracy  cat_f1_macro  cat_precision_weighted    n
+               Ridge-MOS + BLH (ablation) 10.121 15.227  0.469  -1.664         0.581         0.321                   0.556 4320
+   Ridge-MOS (stage-1 + ground + weather) 10.452 15.461  0.452  -1.702         0.590         0.327                   0.564 4320
+LightGBM-MOS (stage-1 + ground + weather) 10.856 16.107  0.406  -0.217         0.639         0.371                   0.628 4320
+       Ridge-MOS without live ground data 10.884 15.923  0.419  -0.511         0.584         0.332                   0.566 4320
+  Compact Ridge (stage-1 + recent ground) 10.903 15.436  0.454  -1.375         0.547         0.293                   0.524 4320
+        Linear bias correction of stage-1 11.330 15.719  0.434   0.082         0.506         0.285                   0.507 4320
+        Ground persistence (value at t-4) 15.851 22.607 -0.171  -1.310         0.501         0.284                   0.487 4320
+      Raw stage-1 forecast (uncalibrated) 16.490 21.569 -0.066 -15.405         0.489         0.229                   0.491 4320
+           Ground mean of training months 17.257 21.999 -0.109   0.151         0.514         0.136                   0.264 4320
+FWD
+                                    model    MAE   RMSE     R2    bias  cat_accuracy  cat_f1_macro  cat_precision_weighted    n
+  Compact Ridge (stage-1 + recent ground)  9.928 12.272  0.517   4.557         0.537         0.348                   0.687 3105
+        Linear bias correction of stage-1 10.754 13.880  0.382   6.530         0.505         0.385                   0.575 3105
+      Raw stage-1 forecast (uncalibrated) 13.378 16.602  0.116 -12.114         0.518         0.290                   0.521 3105
+LightGBM-MOS (stage-1 + ground + weather) 13.524 18.705 -0.122   9.579         0.554         0.326                   0.629 3105
+        Ground persistence (value at t-4) 13.662 18.760 -0.129  -0.161         0.501         0.353                   0.496 3105
+   Ridge-MOS (stage-1 + ground + weather) 14.113 20.039 -0.288   7.359         0.498         0.271                   0.575 3105
+               Ridge-MOS + BLH (ablation) 15.061 20.804 -0.388   8.680         0.488         0.259                   0.599 3105
+           Ground mean of training months 18.766 21.265 -0.450   7.888         0.469         0.160                   0.220 3105
+       Ridge-MOS without live ground data 19.744 24.737 -0.963  15.408         0.376         0.203                   0.523 3105
+selected: Compact Ridge (stage-1 + recent ground)
+model
+Compact Ridge (stage-1 + recent ground)      10.42
+Linear bias correction of stage-1            11.04
+LightGBM-MOS (stage-1 + ground + weather)    12.19
+Ridge-MOS (stage-1 + ground + weather)       12.28
+Ridge-MOS without live ground data           15.31
+Name: MAE, dtype: float64
+realistic (real weather forecasts):
+ h  MOS_MAE_real_NWP  MOS_R2_real_NWP  MOS_cat_acc_real_NWP  raw_stage1_MAE_real_NWP  MOS_MAE_oracle  MOS_R2_oracle
+ 1              9.83             0.53                  0.65                    16.97            9.81           0.55
+ 2             10.60             0.48                  0.60                    16.86           10.84           0.49
+ 3             10.88             0.46                  0.56                    17.10           11.02           0.46
+ 4             11.09             0.40                  0.55                    17.32           10.91           0.45
+ 5             11.06             0.39                  0.55                    17.68           11.04           0.43
+ 6             11.04             0.40                  0.57                    17.58           11.02           0.44
+ 7             11.20             0.40                  0.57                    18.23           10.89           0.45
+done

@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "title": "Design System: Bhayli Air (KHJ230)",
+  "extensions": {
+    "colorMeta": {
+      "paper": { "role": "neutral", "displayName": "Paper", "canonical": "#ffffff", "tonalRamp": ["#111418", "#2c3139", "#5a626d", "#8a94a2", "#c4cdd9", "#e4eaf2", "#f6f8fb", "#ffffff"] },
+      "grey-1": { "role": "neutral", "displayName": "Grey 1", "canonical": "#f6f8fb", "tonalRamp": ["#111418", "#2c3139", "#5a626d", "#8a94a2", "#c4cdd9", "#e4eaf2", "#f6f8fb", "#ffffff"] },
+      "grey-2": { "role": "neutral", "displayName": "Grey 2 Hairline", "canonical": "#e4eaf2", "tonalRamp": ["#111418", "#2c3139", "#5a626d", "#8a94a2", "#c4cdd9", "#e4eaf2", "#f6f8fb", "#ffffff"] },
+      "grey-3": { "role": "neutral", "displayName": "Grey 3 Quiet Rule", "canonical": "#c4cdd9", "tonalRamp": ["#111418", "#2c3139", "#5a626d", "#8a94a2", "#c4cdd9", "#e4eaf2", "#f6f8fb", "#ffffff"] },
+      "grey-4": { "role": "neutral", "displayName": "Grey 4", "canonical": "#8a94a2", "tonalRamp": ["#111418", "#2c3139", "#5a626d", "#8a94a2", "#c4cdd9", "#e4eaf2", "#f6f8fb", "#ffffff"] },
+      "grey-5": { "role": "neutral", "displayName": "Grey 5 Secondary Text", "canonical": "#5a626d", "tonalRamp": ["#111418", "#2c3139", "#5a626d", "#8a94a2", "#c4cdd9", "#e4eaf2", "#f6f8fb", "#ffffff"] },
+      "grey-6": { "role": "neutral", "displayName": "Grey 6", "canonical": "#2c3139", "tonalRamp": ["#111418", "#2c3139", "#5a626d", "#8a94a2", "#c4cdd9", "#e4eaf2", "#f6f8fb", "#ffffff"] },
+      "ink": { "role": "neutral", "displayName": "Drafting Ink", "canonical": "#111418", "tonalRamp": ["#111418", "#2c3139", "#5a626d", "#8a94a2", "#c4cdd9", "#e4eaf2", "#f6f8fb", "#ffffff"] },
+      "construction-blue": { "role": "primary", "displayName": "Construction Blue", "canonical": "#0057ff", "tonalRamp": ["#001a57", "#002d8f", "#0043c7", "#0057ff", "#4d86ff", "#8fb3ff", "#c9dbff", "#e8f0ff"] },
+      "construction-blue-ink": { "role": "primary", "displayName": "Construction Blue Ink", "canonical": "#0043c7", "tonalRamp": ["#001a57", "#002d8f", "#0043c7", "#0057ff", "#4d86ff", "#8fb3ff", "#c9dbff", "#e8f0ff"] },
+      "construction-blue-wash": { "role": "primary", "displayName": "Construction Blue Wash", "canonical": "#e8f0ff", "tonalRamp": ["#001a57", "#002d8f", "#0043c7", "#0057ff", "#4d86ff", "#8fb3ff", "#c9dbff", "#e8f0ff"] },
+      "grid-major": { "role": "neutral", "displayName": "Grid Major (48px)", "canonical": "#dbe5ff", "tonalRamp": ["#001a57", "#002d8f", "#0043c7", "#0057ff", "#8fb3ff", "#dbe5ff", "#eef3ff", "#ffffff"] },
+      "grid-minor": { "role": "neutral", "displayName": "Grid Minor (24px)", "canonical": "#eef3ff", "tonalRamp": ["#001a57", "#002d8f", "#0043c7", "#0057ff", "#8fb3ff", "#dbe5ff", "#eef3ff", "#ffffff"] },
+      "cpcb-good": { "role": "secondary", "displayName": "CPCB Good", "canonical": "#009865", "tonalRamp": ["#00281a", "#00492f", "#006c48", "#009865", "#4db893", "#8fd4ba", "#c7eadc", "#ecf8f3"] },
+      "cpcb-satisfactory": { "role": "secondary", "displayName": "CPCB Satisfactory", "canonical": "#a3c853", "tonalRamp": ["#26300f", "#43561c", "#63802b", "#a3c853", "#bcd882", "#d3e6ab", "#e8f2d4", "#f6faee"] },
+      "cpcb-moderate": { "role": "secondary", "displayName": "CPCB Moderate", "canonical": "#fff833", "tonalRamp": ["#3d3b00", "#6b6800", "#a39f00", "#fff833", "#fffa70", "#fffca3", "#fffdd1", "#fffeef"] },
+      "cpcb-poor": { "role": "secondary", "displayName": "CPCB Poor", "canonical": "#f29c33", "tonalRamp": ["#3d2200", "#663a00", "#8a4b00", "#f29c33", "#f6b96d", "#f9d3a3", "#fce9d1", "#fff7ec"] },
+      "cpcb-very-poor": { "role": "secondary", "displayName": "CPCB Very Poor", "canonical": "#e93f33", "tonalRamp": ["#3f0d09", "#6e1811", "#a8261c", "#e93f33", "#f07a71", "#f5aaa4", "#fad4d1", "#fdf0ef"] },
+      "cpcb-severe": { "role": "secondary", "displayName": "CPCB Severe", "canonical": "#af2d24", "tonalRamp": ["#2e0b09", "#541410", "#7f1f18", "#af2d24", "#cb6a63", "#de9f9a", "#efcfcc", "#f9eeed"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Uppercase page titles on secondary views." },
+      "headline": { "displayName": "Headline", "purpose": "The selected day's date above the numeral." },
+      "readout": { "displayName": "Readout", "purpose": "Summary figures in the readout strip." },
+      "title": { "displayName": "Title", "purpose": "Uppercase sheet heads and panel heads." },
+      "body": { "displayName": "Body", "purpose": "Running text with tabular figures; prose capped at 70ch." },
+      "small": { "displayName": "Small", "purpose": "Notes, legends, sources, footer." },
+      "label": { "displayName": "Label", "purpose": "Tracked caps for buttons, tabs, filters, chips, table heads and field labels." }
+    },
+    "shadows": [
+      { "name": "selected-day-underline", "value": "inset 0 -4px 0 #0057ff", "purpose": "Blue underline on the selected forecast day (a rule device, not elevation)." },
+      { "name": "today-underline", "value": "inset 0 -3px 0 #111418", "purpose": "Black underline under today's date label." },
+      { "name": "dialog-backdrop", "value": "rgba(17, 20, 24, .72)", "purpose": "Backdrop behind the figure zoom dialog." }
+    ],
+    "motion": [
+      { "name": "ease", "value": "cubic-bezier(.16, 1, .3, 1)", "purpose": "The single easing for every transition." },
+      { "name": "numeral-cell-build", "value": "opacity 300ms, transform 380ms (scale .4 to 1); delay 9ms per cell + 40ms per digit", "purpose": "Signature: numeral rebuilds cell by cell in reading order when the selected day changes." },
+      { "name": "bar-height", "value": "height 500ms", "purpose": "Forecast bars settle to their AQI height." },
+      { "name": "disclosure", "value": "transform 250ms", "purpose": "Dataset row plus rotates to minus on open." },
+      { "name": "reduced-motion", "value": "all transitions 0ms", "purpose": "prefers-reduced-motion removes all motion." }
+    ],
+    "breakpoints": [
+      { "name": "stack", "value": "1180px" },
+      { "name": "mobile", "value": "760px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Button",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "Ruled square drafting control with an inline stroked arrow.",
+      "html": "<button class=\"ds-btn\"><svg width=\"18\" height=\"14\" viewBox=\"0 0 18 14\" aria-hidden=\"true\"><path d=\"M17 7H2M8 1 2 7l6 6\"/></svg>Prev</button>",
+      "css": ".ds-btn { font: 600 14px/1 \"Chakra Petch\", \"Archivo\", sans-serif; letter-spacing: .06em; text-transform: uppercase; display: inline-flex; align-items: center; gap: 12px; padding: 11px 14px; border: 2px solid #111418; border-radius: 0; background: #fff; color: #111418; cursor: pointer; } .ds-btn svg path { fill: none; stroke: currentColor; stroke-width: 2; } .ds-btn:hover { background: #e8f0ff; } .ds-btn:focus-visible { outline: 2px solid #0057ff; outline-offset: 2px; } .ds-btn:disabled { border-color: #c4cdd9; color: #8a94a2; background: #f6f8fb; cursor: not-allowed; }"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The black active plane for the one primary action.",
+      "html": "<button class=\"ds-btn-primary\">Next<svg width=\"18\" height=\"14\" viewBox=\"0 0 18 14\" aria-hidden=\"true\"><path d=\"M1 7h15M10 1l6 6-6 6\"/></svg></button>",
+      "css": ".ds-btn-primary { font: 600 14px/1 \"Chakra Petch\", \"Archivo\", sans-serif; letter-spacing: .06em; text-transform: uppercase; display: inline-flex; align-items: center; gap: 12px; padding: 11px 14px; border: 2px solid #111418; border-radius: 0; background: #111418; color: #fff; cursor: pointer; } .ds-btn-primary svg path { fill: none; stroke: currentColor; stroke-width: 2; } .ds-btn-primary:hover { background: #2c3139; } .ds-btn-primary:focus-visible { outline: 2px solid #0057ff; outline-offset: 2px; }"
+    },
+    {
+      "name": "Filter",
+      "kind": "chip",
+      "refersTo": "filter",
+      "description": "Toggle filter; pressed becomes the black plane.",
+      "html": "<div style=\"display:flex;gap:8px\"><button class=\"ds-filter\" aria-pressed=\"true\">All</button><button class=\"ds-filter\" aria-pressed=\"false\">Air quality</button></div>",
+      "css": ".ds-filter { font: 600 13px/1 \"Chakra Petch\", \"Archivo\", sans-serif; letter-spacing: .05em; text-transform: uppercase; padding: 9px 12px; border: 1.5px solid #c4cdd9; border-radius: 0; background: #fff; color: #2c3139; cursor: pointer; } .ds-filter:hover { border-color: #0057ff; } .ds-filter:focus-visible { outline: 2px solid #0057ff; outline-offset: 2px; } .ds-filter[aria-pressed=\"true\"] { background: #111418; border-color: #111418; color: #fff; }"
+    },
+    {
+      "name": "Category Chip",
+      "kind": "chip",
+      "refersTo": "category-chip",
+      "description": "CPCB category, colour always paired with its name.",
+      "html": "<span style=\"display:flex;gap:8px;flex-wrap:wrap\"><span class=\"ds-chip\" style=\"background:#009865;color:#fff\">Good</span><span class=\"ds-chip\" style=\"background:#a3c853\">Satisfactory</span><span class=\"ds-chip\" style=\"background:#fff833\">Moderate</span><span class=\"ds-chip\" style=\"background:#f29c33\">Poor</span><span class=\"ds-chip\" style=\"background:#e93f33;color:#fff\">Very Poor</span><span class=\"ds-chip\" style=\"background:#af2d24;color:#fff\">Severe</span></span>",
+      "css": ".ds-chip { display: inline-flex; align-items: center; font: 600 12px/1 \"Chakra Petch\", \"Archivo\", sans-serif; letter-spacing: .05em; text-transform: uppercase; padding: 5px 8px; border: 1.5px solid #111418; border-radius: 0; color: #111418; white-space: nowrap; }"
+    },
+    {
+      "name": "Tabs",
+      "kind": "nav",
+      "refersTo": "tab-active",
+      "description": "Topbar tabs; the current tab sits on a black parallelogram.",
+      "html": "<nav class=\"ds-tabs\"><a href=\"#\" aria-current=\"page\">15-day forecast</a><a href=\"#\">Live stations</a><a href=\"#\">Drivers &amp; hotspots</a></nav>",
+      "css": ".ds-tabs { display: flex; align-items: stretch; min-height: 64px; border-bottom: 2px solid #111418; background: #fff; } .ds-tabs a { position: relative; display: flex; align-items: center; padding: 0 22px; font: 600 15px \"Chakra Petch\", \"Archivo\", sans-serif; letter-spacing: .06em; text-transform: uppercase; color: #2c3139; text-decoration: none; white-space: nowrap; z-index: 0; } .ds-tabs a:hover { color: #0043c7; } .ds-tabs a:focus-visible { outline: 2px solid #0057ff; outline-offset: 2px; } .ds-tabs a[aria-current=\"page\"] { color: #fff; } .ds-tabs a[aria-current=\"page\"]::before { content: \"\"; position: absolute; inset: 12px 4px; background: #111418; z-index: -1; clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%); }"
+    },
+    {
+      "name": "Sheet",
+      "kind": "card",
+      "refersTo": "sheet",
+      "description": "2px-ruled panel with a caps head and the blue 45-degree slash; sheets share rules with neighbours.",
+      "html": "<section class=\"ds-sheet\"><div class=\"ds-sheet-head\"><h2>Observed and forecast AQI</h2><span>CPCB Bapunagar, last 45 days</span></div><div class=\"ds-sheet-body\">Sheet content on paper.</div></section><section class=\"ds-sheet\"><div class=\"ds-sheet-head\"><h2>Next sheet</h2></div><div class=\"ds-sheet-body\">Joined on the shared rule.</div></section>",
+      "css": ".ds-sheet { background: #fff; border: 2px solid #111418; border-radius: 0; font: 16px/1.5 \"Archivo\", system-ui, sans-serif; color: #111418; } .ds-sheet + .ds-sheet { margin-top: -2px; } .ds-sheet-head { position: relative; display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 14px 56px 14px 20px; border-bottom: 1px solid #c4cdd9; } .ds-sheet-head h2 { margin: 0; font: 600 18px \"Chakra Petch\", \"Archivo\", sans-serif; letter-spacing: .06em; text-transform: uppercase; } .ds-sheet-head span { font-size: 13px; color: #5a626d; } .ds-sheet-head::after { content: \"\"; position: absolute; right: 18px; top: 50%; width: 22px; height: 2px; background: #0057ff; transform: translateY(-50%) rotate(-45deg); } .ds-sheet-body { padding: 20px; }"
+    },
+    {
+      "name": "Grid-Built Numeral",
+      "kind": "custom",
+      "refersTo": "numeral",
+      "description": "Signature: AQI drawn as 5x7 ink cells on the construction grid with 45-degree half-cell chamfers.",
+      "html": "<div class=\"ds-numeral\" role=\"img\" aria-label=\"AQI 16\"><div class=\"ds-digit\"><i></i><i class=\"r\"></i><i class=\"on\"></i><i></i><i></i><i></i><i></i><i class=\"on\"></i><i></i><i></i><i></i><i></i><i class=\"on\"></i><i></i><i></i><i></i><i></i><i class=\"on\"></i><i></i><i></i><i></i><i></i><i class=\"on\"></i><i></i><i></i><i></i><i></i><i class=\"on\"></i><i></i><i></i><i></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i></i></div><div class=\"ds-digit\"><i class=\"r\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"n\"></i><i class=\"on\"></i><i></i><i></i><i></i><i></i><i class=\"on\"></i><i></i><i></i><i></i><i></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"n\"></i><i class=\"on\"></i><i></i><i></i><i></i><i class=\"on\"></i><i class=\"on\"></i><i></i><i></i><i></i><i class=\"on\"></i><i class=\"L\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"J\"></i></div></div>",
+      "css": ".ds-numeral { --px: 14px; display: flex; gap: var(--px); padding: 14px; background-color: #fff; background-image: linear-gradient(#dbe5ff 1px, transparent 1px), linear-gradient(90deg, #dbe5ff 1px, transparent 1px); background-size: var(--px) var(--px); background-position: 13px 13px; } .ds-digit { display: grid; grid-template-columns: repeat(5, var(--px)); grid-auto-rows: var(--px); } .ds-digit i { display: block; } .ds-digit i.on, .ds-digit i.r, .ds-digit i.n, .ds-digit i.L, .ds-digit i.J { background: #111418; } .ds-digit i.r { clip-path: polygon(100% 0, 100% 100%, 0 100%); } .ds-digit i.n { clip-path: polygon(0 0, 100% 100%, 0 100%); } .ds-digit i.L { clip-path: polygon(0 0, 100% 0, 100% 100%); } .ds-digit i.J { clip-path: polygon(0 0, 100% 0, 0 100%); }"
+    },
+    {
+      "name": "Category Plane",
+      "kind": "custom",
+      "refersTo": "category-plane",
+      "description": "The view's one coloured plane: category name on its CPCB fill beside the day's facts.",
+      "html": "<div class=\"ds-cat\"><div class=\"ds-cat-sw\">Moderate</div><div class=\"ds-cat-facts\"><span><b>80 % range</b> 94–139</span><span><b>PM2.5</b> 59 µg/m³ · Satisfactory</span></div></div>",
+      "css": ".ds-cat { display: grid; grid-template-columns: auto 1fr; border: 2px solid #111418; } .ds-cat-sw { padding: 14px 18px; background: #fff833; color: #111418; font: 700 22px \"Chakra Petch\", \"Archivo\", sans-serif; letter-spacing: .04em; text-transform: uppercase; display: flex; align-items: center; } .ds-cat-facts { padding: 10px 16px; display: grid; gap: 2px; font: 15px/1.5 \"Archivo\", sans-serif; font-variant-numeric: tabular-nums; background: #fff; border-left: 2px solid #111418; } .ds-cat-facts b { font-family: \"Chakra Petch\", sans-serif; font-weight: 600; }"
+    },
+    {
+      "name": "Forecast Day Cell",
+      "kind": "custom",
+      "refersTo": "day-cell-selected",
+      "description": "One of fifteen equal grid columns; bar height is AQI, whisker is the 80 % range, guidance days hatched.",
+      "html": "<div class=\"ds-days\"><button class=\"ds-day\"><span class=\"ds-val\">111</span><span class=\"ds-bar\" style=\"height:110px\"></span></button><button class=\"ds-day\" aria-pressed=\"true\"><span class=\"ds-val\">116</span><span class=\"ds-bar\" style=\"height:116px\"></span></button><button class=\"ds-day ds-guide\"><span class=\"ds-val\">117</span><span class=\"ds-bar\" style=\"height:117px\"></span></button></div>",
+      "css": ".ds-days { display: grid; grid-template-columns: repeat(3, 56px); height: 170px; border-bottom: 2px solid #111418; } .ds-day { position: relative; display: flex; flex-direction: column; justify-content: flex-end; align-items: stretch; padding: 0; border: 0; border-left: 1px solid #e4eaf2; background: transparent; cursor: pointer; } .ds-day:hover { background: #e8f0ff; } .ds-day:focus-visible { outline: 2px solid #0057ff; outline-offset: 2px; } .ds-day[aria-pressed=\"true\"] { background: #e8f0ff; box-shadow: inset 0 -4px 0 #0057ff; } .ds-day[aria-pressed=\"true\"] .ds-val { color: #0043c7; } .ds-bar { display: block; margin: 0 18%; background: #fff833; border: 1.5px solid #111418; transition: height .5s cubic-bezier(.16, 1, .3, 1); } .ds-guide .ds-bar { background-image: repeating-linear-gradient(135deg, transparent 0 5px, rgba(17, 20, 24, .28) 5px 6px); } .ds-val { text-align: center; margin-bottom: 6px; font: 600 14px/1 \"Chakra Petch\", sans-serif; color: #111418; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Construction Sheet",
+    "overview": "The dashboard is a drawing sheet laid over a blue construction grid, after Wim Crouwel's gridded type specimens. The grid is not texture: it is the layout armature, visible on the page ground, and the headline number is literally assembled from its cells. The selected day's AQI is a monumental numeral built cell by cell; the fifteen forecast days are fifteen equal grid columns whose bar height is the AQI on one fixed scale. Every panel is a sheet joined to its neighbours on shared 2px black rules.\n\nThe palette is engineering paper: white ground, faint blue construction lines, black ink and rules, one stepped grey ramp. Colour carries meaning only. Blue is the draughtsman's pencil (grid, selection, focus, the forecast line). Black is the active plane. The six CPCB category colours appear only where a category is being stated, always with its name. Density is that of a technical sheet: tight, ruled, tabular, legible across a room for the headline and on approach for detail.\n\nThe world refuses the KPI-card SaaS template: no floating rounded cards, no gutters between panels, no drop shadows, no decorative colour.",
+    "keyCharacteristics": [
+      "Visible two-level construction grid (48px major, 24px minor) on white as the literal armature.",
+      "24px module (half the major grid) governs layout and the numeral; 18px numeral cells on mobile.",
+      "Monumental 5x7 cell numeral with straight strokes and 45-degree half-cell chamfers.",
+      "2px black rules; panels share edges, never float.",
+      "Square corners everywhere; the only non-orthogonal geometry is the 45-degree slash and chamfer.",
+      "Colour by meaning: blue for construction and selection, black for active, CPCB colours for category only."
+    ],
+    "rules": [
+      { "name": "The Earned Accent Rule", "body": "The one coloured plane on a view is the CPCB category colour, and it appears only where a category is stated, always with its name in the same element. A category colour never decorates, never codes a non-AQI series, and never appears without its label.", "section": "colors" },
+      { "name": "The Pencil Rule", "body": "Blue belongs to the construction layer: grid, selection, focus, the forecast line, the slash. It is never a fill for a primary action; the active plane is black.", "section": "colors" },
+      { "name": "The Grey-Plus-One Rule", "body": "Non-AQI charts are drawn in the grey ramp with at most one blue highlight (the subject, such as Bhayli among areas, or electric among fuels).", "section": "colors" },
+      { "name": "The Tabular Rule", "body": "All figures are tabular (Archivo tnum on the body; Chakra Petch for emphasised values), so columns of AQI and dates align on the grid.", "section": "typography" },
+      { "name": "The No-Mono Rule", "body": "The direction promised mono labels; no mono face ships. Labels are Chakra Petch caps with tracking, and numerals are tabular Archivo. Do not introduce a monospace face to satisfy the original promise.", "section": "typography" },
+      { "name": "The Shared-Rule Rule", "body": "Panels join edge to edge on one shared 2px rule. No gutters between sheets, no floating cards. The only gapped grid is the EDA figure gallery (one cell gap, quiet 1px borders).", "section": "layout" },
+      { "name": "The Proportional-Time Rule", "body": "Any time axis spaces days by calendar distance, never by index of available data.", "section": "layout" },
+      { "name": "The Ruled-Not-Raised Rule", "body": "No drop shadows. Emphasis is a heavier rule, a black plane or a blue underline.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do keep the 48px/24px construction grid visible on the page ground, and size the layout and the numeral from the 24px cell (18px numeral cells on mobile).",
+      "Do build headline numbers from grid cells with straight strokes and 45-degree half-cell chamfers.",
+      "Do join panels on shared 2px ink rules with -2px overlap.",
+      "Do pair every CPCB category colour with its category name in the same element.",
+      "Do reserve blue for grid, selection, focus, the forecast line and the slash; make active and primary states the black plane.",
+      "Do draw non-AQI charts in the grey ramp with one blue highlight.",
+      "Do hatch seasonal-guidance days 8–15 and mark the day-7 seam with a 3px ink rule.",
+      "Do space time axes by calendar days, mark today with a black underline and \"Today\", and dim and strike past days.",
+      "Do honour reduced motion: cell rebuild and all transitions drop to 0ms."
+    ],
+    "donts": [
+      "Don't float cards with gutters, radius or drop shadows.",
+      "Don't use a CPCB category colour for anything but category meaning, or show one without its label.",
+      "Don't fill a primary button or active state with blue.",
+      "Don't render the numeral with staircase diagonals or as a typeset font.",
+      "Don't introduce a monospace face; labels are Chakra Petch caps, figures are tabular Archivo.",
+      "Don't use gradients except to draw grid lines, hatching or the CPCB scale track."
+    ]
+  }
+}

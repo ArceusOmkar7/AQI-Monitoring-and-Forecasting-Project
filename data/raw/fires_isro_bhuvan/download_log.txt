@@ -1,0 +1,37 @@
+2018-07-20 processed 50
+3021 dates to fetch
+2978 dates to fetch
+2019-01-23 processed 100
+2019-05-09 processed 200
+2019-08-15 processed 300
+2019-11-25 processed 400
+2020-03-04 processed 500
+2020-06-10 processed 600
+2020-09-18 processed 700
+2020-12-29 processed 800
+2021-04-08 processed 900
+2021-07-14 processed 1000
+2021-10-23 processed 1100
+2022-01-17 processed 1200
+2022-05-13 processed 1300
+2022-08-21 processed 1400
+2022-11-29 processed 1500
+2023-03-07 processed 1600
+2023-04-11 failed: GET failed for https://bhuvan-app1.nrsc.gov.in/disaster/usrtasks/fire/createkml_
+2023-04-10 failed: GET failed for https://bhuvan-app1.nrsc.gov.in/disaster/usrtasks/fire/createkml_
+2023-04-07 failed: GET failed for https://bhuvan-app1.nrsc.gov.in/disaster/usrtasks/fire/createkml_
+2023-04-12 failed: GET failed for https://bhuvan-app1.nrsc.gov.in/disaster/usrtasks/fire/createkml_
+2023-06-21 processed 1700
+2023-09-29 processed 1800
+2024-01-05 processed 1900
+2024-04-15 processed 2000
+2024-07-23 processed 2100
+2024-11-01 processed 2200
+2025-02-09 processed 2300
+2025-05-21 processed 2400
+2025-08-27 processed 2500
+2025-12-04 processed 2600
+2026-03-15 processed 2700
+2026-06-23 processed 2800
+2026-10-01 processed 2900
+dates processed: 3114, with data: 2868, first with data: 2018-12-19, last: 2026-11-29

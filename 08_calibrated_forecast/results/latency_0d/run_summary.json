@@ -1,0 +1,26 @@
+{
+  "aqi": {
+    "selected": "Compact Ridge (stage-1 + recent ground)",
+    "rows": 4320,
+    "ground_latency_days": 0,
+    "selection_mean_MAE": {
+      "Compact Ridge (stage-1 + recent ground)": 16.637,
+      "Linear bias correction of stage-1": 18.982,
+      "LightGBM-MOS (stage-1 + ground + weather)": 22.274,
+      "Ridge-MOS (stage-1 + ground + weather)": 23.383,
+      "Ridge-MOS without live ground data": 31.416
+    }
+  },
+  "pm2_5": {
+    "selected": "Compact Ridge (stage-1 + recent ground)",
+    "rows": 4320,
+    "ground_latency_days": 0,
+    "selection_mean_MAE": {
+      "Compact Ridge (stage-1 + recent ground)": 10.322,
+      "Linear bias correction of stage-1": 11.042,
+      "LightGBM-MOS (stage-1 + ground + weather)": 12.273,
+      "Ridge-MOS (stage-1 + ground + weather)": 12.299,
+      "Ridge-MOS without live ground data": 15.314
+    }
+  }
+}

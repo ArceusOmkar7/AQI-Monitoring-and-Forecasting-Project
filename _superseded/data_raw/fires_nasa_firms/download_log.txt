@@ -1,0 +1,10 @@
+modis 2022:   81525 India detections,   241 within 100 km
+modis 2023:   78425 India detections,   302 within 100 km
+modis 2024:   74029 India detections,   280 within 100 km
+modis 2025:   94917 India detections,   395 within 100 km
+modis 2026: not available (GET failed for https://firms.modaps.eosdis.nasa.gov/data/cou)
+viirs-snpp 2022:  591594 India detections,  2695 within 100 km
+viirs-snpp 2023:  579733 India detections,  2786 within 100 km
+viirs-snpp 2024:  552312 India detections,  2911 within 100 km
+viirs-snpp 2025:  646376 India detections,  3102 within 100 km
+viirs-snpp 2026: not available (GET failed for https://firms.modaps.eosdis.nasa.gov/data/cou)

@@ -1,0 +1,75 @@
+target,h,weather_input,n,MAE,RMSE,R2
+aqi,1,Oracle (observed weather),347,14.904,22.724,0.791
+aqi,1,Climatological weather,347,18.383,26.987,0.705
+aqi,1,NWP forecast,347,15.503,23.526,0.776
+aqi,2,Oracle (observed weather),347,17.232,25.548,0.736
+aqi,2,Climatological weather,347,22.155,31.796,0.59
+aqi,2,NWP forecast,347,18.126,26.308,0.72
+aqi,3,Oracle (observed weather),347,17.552,25.92,0.728
+aqi,3,Climatological weather,347,23.011,33.1,0.556
+aqi,3,NWP forecast,347,19.182,27.566,0.692
+aqi,4,Oracle (observed weather),347,17.46,25.817,0.73
+aqi,4,Climatological weather,347,23.086,33.098,0.556
+aqi,4,NWP forecast,347,19.438,27.921,0.684
+aqi,5,Oracle (observed weather),347,17.198,25.823,0.73
+aqi,5,Climatological weather,347,23.005,33.114,0.556
+aqi,5,NWP forecast,347,19.663,28.308,0.675
+aqi,6,Oracle (observed weather),347,16.894,25.126,0.744
+aqi,6,Climatological weather,347,22.731,32.712,0.567
+aqi,6,NWP forecast,347,20.261,28.828,0.663
+aqi,7,Oracle (observed weather),347,17.427,25.683,0.733
+aqi,7,Climatological weather,347,23.648,33.96,0.533
+aqi,7,NWP forecast,347,21.058,29.652,0.644
+aqi,8,Oracle (observed weather),347,17.394,25.68,0.733
+aqi,8,Climatological weather,347,23.61,33.919,0.534
+aqi,9,Oracle (observed weather),347,17.383,25.736,0.732
+aqi,9,Climatological weather,347,23.883,34.104,0.529
+aqi,10,Oracle (observed weather),347,17.145,25.383,0.739
+aqi,10,Climatological weather,347,23.425,33.457,0.547
+aqi,11,Oracle (observed weather),347,17.209,25.666,0.733
+aqi,11,Climatological weather,347,23.436,33.638,0.542
+aqi,12,Oracle (observed weather),347,17.284,25.849,0.729
+aqi,12,Climatological weather,347,23.392,33.702,0.54
+aqi,13,Oracle (observed weather),347,17.138,25.536,0.736
+aqi,13,Climatological weather,347,23.098,33.241,0.552
+aqi,14,Oracle (observed weather),347,17.696,26.326,0.719
+aqi,14,Climatological weather,347,23.251,34.029,0.531
+aqi,15,Oracle (observed weather),347,17.767,26.564,0.714
+aqi,15,Climatological weather,347,23.573,34.38,0.521
+pm2_5,1,Oracle (observed weather),347,5.857,9.135,0.722
+pm2_5,1,Climatological weather,347,6.74,10.23,0.652
+pm2_5,1,NWP forecast,347,6.074,9.365,0.708
+pm2_5,2,Oracle (observed weather),347,7.766,11.503,0.56
+pm2_5,2,Climatological weather,347,9.355,13.589,0.386
+pm2_5,2,NWP forecast,347,8.178,11.876,0.531
+pm2_5,3,Oracle (observed weather),347,8.31,12.216,0.504
+pm2_5,3,Climatological weather,347,10.018,14.339,0.316
+pm2_5,3,NWP forecast,347,8.733,12.491,0.481
+pm2_5,4,Oracle (observed weather),347,8.418,12.42,0.487
+pm2_5,4,Climatological weather,347,10.17,14.672,0.284
+pm2_5,4,NWP forecast,347,9.189,13.185,0.422
+pm2_5,5,Oracle (observed weather),347,8.572,12.72,0.462
+pm2_5,5,Climatological weather,347,10.248,14.821,0.269
+pm2_5,5,NWP forecast,347,9.113,13.346,0.407
+pm2_5,6,Oracle (observed weather),347,8.434,12.425,0.486
+pm2_5,6,Climatological weather,347,10.088,14.335,0.316
+pm2_5,6,NWP forecast,347,9.171,13.18,0.422
+pm2_5,7,Oracle (observed weather),347,8.269,12.242,0.501
+pm2_5,7,Climatological weather,347,9.992,14.31,0.319
+pm2_5,7,NWP forecast,347,9.027,13.125,0.427
+pm2_5,8,Oracle (observed weather),347,8.225,12.264,0.5
+pm2_5,8,Climatological weather,347,10.06,14.592,0.292
+pm2_5,9,Oracle (observed weather),347,8.344,12.465,0.483
+pm2_5,9,Climatological weather,347,10.078,14.627,0.288
+pm2_5,10,Oracle (observed weather),347,8.329,12.103,0.513
+pm2_5,10,Climatological weather,347,10.045,14.388,0.311
+pm2_5,11,Oracle (observed weather),347,8.322,11.917,0.528
+pm2_5,11,Climatological weather,347,9.993,14.085,0.34
+pm2_5,12,Oracle (observed weather),347,8.306,11.895,0.529
+pm2_5,12,Climatological weather,347,9.868,13.973,0.35
+pm2_5,13,Oracle (observed weather),347,8.171,11.681,0.546
+pm2_5,13,Climatological weather,347,9.795,13.944,0.353
+pm2_5,14,Oracle (observed weather),347,8.214,11.672,0.547
+pm2_5,14,Climatological weather,347,9.864,14.134,0.335
+pm2_5,15,Oracle (observed weather),347,8.093,11.78,0.538
+pm2_5,15,Climatological weather,347,9.888,14.436,0.307

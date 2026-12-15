@@ -1,0 +1,31 @@
+{
+ "population_2017": 2316311.5,
+ "population_2018": 2332398.5,
+ "population_2019": 2346731.75,
+ "population_2020": 2371000.0,
+ "landcover_2020": {
+  "tree": 0.1668,
+  "shrub": 0.0016,
+  "grass": 0.048,
+  "crop": 0.5492,
+  "built": 0.1375,
+  "bare": 0.0869,
+  "water": 0.0099,
+  "wetland": 0.0
+ },
+ "landcover_2021": {
+  "tree": 0.2481,
+  "shrub": 0.0005,
+  "grass": 0.1128,
+  "crop": 0.4646,
+  "built": 0.1527,
+  "bare": 0.012,
+  "water": 0.0092,
+  "wetland": 0.0
+ },
+ "elevation_m": {
+  "min": 3.75891375541687,
+  "max": 72.08097076416016,
+  "mean": 34.8
+ }
+}

@@ -1,0 +1,217 @@
+{
+  "prominent_pollutant_days": {
+    "o3": 1551,
+    "pm2_5": 39,
+    "pm10": 2
+  },
+  "category_days": {
+    "Good": 20,
+    "Satisfactory": 456,
+    "Moderate": 1015,
+    "Poor": 99,
+    "Very Poor": 2,
+    "Severe": 0
+  },
+  "stl_weekly": {
+    "seasonal_share_of_variance": 0.837,
+    "residual_share_of_variance": 0.233,
+    "trend_slope_aqi_per_year": 4.2
+  },
+  "aqi_autocorrelation": {
+    "1": 0.844,
+    "2": 0.735,
+    "3": 0.688,
+    "5": 0.642,
+    "7": 0.595,
+    "10": 0.567,
+    "15": 0.519,
+    "20": 0.484,
+    "30": 0.412,
+    "60": 0.047,
+    "365": 0.567
+  },
+  "spearman_with_aqi": {
+    "rh_mean": -0.68,
+    "precip_sum": -0.65,
+    "wind_mean": -0.61,
+    "dewpoint_mean": -0.61,
+    "cloud_mean": -0.59,
+    "wind_max": -0.45,
+    "temp_mean": 0.09,
+    "radiation_sum": 0.36,
+    "fires_100km (Bhuvan)": 0.45,
+    "so2": 0.46,
+    "pressure_mean": 0.48,
+    "pm10": 0.49,
+    "no2": 0.58,
+    "pm2_5": 0.63,
+    "co_8h": 0.68,
+    "temp_range": 0.69,
+    "o3_8h": 0.99
+  },
+  "fire_source": "ISRO Bhuvan (NRSC) JPSS-1 VIIRS 375 m",
+  "fire_days_with_data_%": 98.1,
+  "fires_within_100km_per_year": {
+    "2022": 6,
+    "2023": 615,
+    "2024": 552,
+    "2025": 1118,
+    "2026": 1573
+  },
+  "fires_within_25km_per_year": {
+    "2025": 22,
+    "2026": 68
+  },
+  "diwali_2026_ground_pm25_uplift_pct": 95.4,
+  "diwali_pm25_uplift_pct": 10.8,
+  "climatology_corr_leave_one_year_out": 0.728,
+  "persistence_beats_climatology_up_to_h": 2,
+  "era5_vs_imd": {
+    "imd_tmax": {
+      "pearson_r": 0.952,
+      "mean_bias_era5_minus_imd": 0.06,
+      "n_days": 1587
+    },
+    "imd_tmin": {
+      "pearson_r": 0.967,
+      "mean_bias_era5_minus_imd": 1.06,
+      "n_days": 1587
+    },
+    "imd_rain": {
+      "pearson_r": 0.736,
+      "mean_bias_era5_minus_imd": 0.72,
+      "n_days": 1587,
+      "rain_day_agreement_%": 91.4,
+      "annual_total_era5_mm": 1061.0,
+      "annual_total_imd_mm": 800.0
+    }
+  },
+  "era5_minus_imd_bias_by_year": {
+    "tmax": {
+      "2022": -0.88,
+      "2023": 0.06,
+      "2024": 0.22,
+      "2025": 0.48,
+      "2026": -0.16
+    },
+    "tmin": {
+      "2022": 0.28,
+      "2023": 0.62,
+      "2024": 0.99,
+      "2025": 1.74,
+      "2026": 1.19
+    }
+  },
+  "bhuvan_quality": {
+    "nearest_detection_km_by_year": {
+      "2019": 36.5,
+      "2020": 21.0,
+      "2021": 26.0,
+      "2022": 33.1,
+      "2023": 25.2,
+      "2024": 26.1,
+      "2025": 8.4,
+      "2026": 4.2
+    },
+    "within_25km_by_year": {
+      "2019": 0,
+      "2020": 1,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 22,
+      "2026": 68
+    }
+  },
+  "aqi_by_imd_rain_class": {
+    "no rain (<0.1)": {
+      "days": 1202,
+      "cams_aqi_median": 146.2,
+      "ground_days": 232,
+      "ground_aqi_median": 100.0,
+      "ground_pm25_median": 45.1
+    },
+    "very light (0.1-2.4)": {
+      "days": 158,
+      "cams_aqi_median": 89.6,
+      "ground_days": 25,
+      "ground_aqi_median": 88.0,
+      "ground_pm25_median": 27.4
+    },
+    "light (2.5-15.5)": {
+      "days": 145,
+      "cams_aqi_median": 76.9,
+      "ground_days": 19,
+      "ground_aqi_median": 79.6,
+      "ground_pm25_median": 27.8
+    },
+    "moderate (15.6-64.4)": {
+      "days": 82,
+      "cams_aqi_median": 72.7,
+      "ground_days": 11,
+      "ground_aqi_median": 85.8,
+      "ground_pm25_median": 23.6
+    }
+  },
+  "ground_category_days_vs_cams": {
+    "CPCB ground": {
+      "Good": 0,
+      "Satisfactory": 165,
+      "Moderate": 113,
+      "Poor": 8,
+      "Very Poor": 2,
+      "Severe": 0
+    },
+    "CAMS same days": {
+      "Good": 2,
+      "Satisfactory": 95,
+      "Moderate": 169,
+      "Poor": 20,
+      "Very Poor": 2,
+      "Severe": 0
+    }
+  },
+  "ground_vs_weather_spearman": {
+    "ground_aqi": {
+      "temp_mean": -0.06,
+      "temp_range": 0.64,
+      "rh_mean": -0.59,
+      "precip_sum": -0.52,
+      "wind_mean": -0.58,
+      "pressure_mean": 0.45,
+      "radiation_sum": 0.01,
+      "cloud_mean": -0.51,
+      "imd_rain": -0.39,
+      "imd_tmax": 0.11,
+      "imd_tmin": -0.42
+    },
+    "ground_pm2_5": {
+      "temp_mean": -0.04,
+      "temp_range": 0.73,
+      "rh_mean": -0.72,
+      "precip_sum": -0.62,
+      "wind_mean": -0.61,
+      "pressure_mean": 0.58,
+      "radiation_sum": 0.07,
+      "cloud_mean": -0.62,
+      "imd_rain": -0.49,
+      "imd_tmax": 0.14,
+      "imd_tmin": -0.49
+    },
+    "cams_aqi": {
+      "temp_mean": 0.11,
+      "temp_range": 0.76,
+      "rh_mean": -0.74,
+      "precip_sum": -0.67,
+      "wind_mean": -0.71,
+      "pressure_mean": 0.6,
+      "radiation_sum": 0.17,
+      "cloud_mean": -0.68,
+      "imd_rain": -0.52,
+      "imd_tmax": 0.28,
+      "imd_tmin": -0.46
+    }
+  },
+  "cpcb_live_feed_snapshots": 2
+}

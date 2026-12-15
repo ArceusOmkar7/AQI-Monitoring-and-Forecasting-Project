@@ -1,0 +1,33 @@
+target,h,features,val_MAE,test_MAE
+aqi,1,baseline (phase 5),11.865,14.904
+aqi,1,+ BLH,11.827,14.909
+aqi,1,+ slow drivers,12.14,14.919
+aqi,1,+ BLH + slow,11.853,14.805
+aqi,3,baseline (phase 5),12.529,17.552
+aqi,3,+ BLH,12.37,17.824
+aqi,3,+ slow drivers,12.628,17.738
+aqi,3,+ BLH + slow,12.522,17.571
+aqi,7,baseline (phase 5),13.68,17.427
+aqi,7,+ BLH,13.205,17.266
+aqi,7,+ slow drivers,13.435,17.462
+aqi,7,+ BLH + slow,13.265,17.377
+aqi,15,baseline (phase 5),11.913,17.767
+aqi,15,+ BLH,11.95,17.977
+aqi,15,+ slow drivers,12.061,17.902
+aqi,15,+ BLH + slow,12.627,17.704
+pm2_5,1,baseline (phase 5),5.442,5.857
+pm2_5,1,+ BLH,5.359,5.843
+pm2_5,1,+ slow drivers,5.442,5.824
+pm2_5,1,+ BLH + slow,5.357,5.893
+pm2_5,3,baseline (phase 5),8.595,8.31
+pm2_5,3,+ BLH,8.621,8.083
+pm2_5,3,+ slow drivers,8.805,8.069
+pm2_5,3,+ BLH + slow,8.508,8.129
+pm2_5,7,baseline (phase 5),9.638,8.269
+pm2_5,7,+ BLH,9.336,8.365
+pm2_5,7,+ slow drivers,9.699,8.312
+pm2_5,7,+ BLH + slow,9.321,8.291
+pm2_5,15,baseline (phase 5),9.516,8.093
+pm2_5,15,+ BLH,9.472,8.069
+pm2_5,15,+ slow drivers,9.952,8.017
+pm2_5,15,+ BLH + slow,9.741,8.14

@@ -1,0 +1,289 @@
+
+===== 02_preprocessing/build_daily_dataset.py =====
+{
+  "rows": 1592,
+  "start": "2022-08-05",
+  "end": "2026-12-13",
+  "missing_per_column": {
+    "fires_25km": 347,
+    "fires_100km": 347,
+    "fire_frp_100km": 347
+  },
+  "fires_covered_until": "2025-12-31",
+  "hourly_aq_rows": 38208,
+  "hourly_weather_rows": 38208
+}
+AQI missing days: 0
+        pm2_5    pm10     no2     so2   o3_8h   co_8h     aqi
+count  1592.0  1592.0  1592.0  1592.0  1592.0  1592.0  1592.0
+mean     32.2    48.1    20.4    11.9   118.4     0.5   132.0
+std      17.2    21.4    12.2     4.8    34.0     0.3    47.6
+min       0.7     1.0     0.0     0.3    28.4     0.1    28.4
+25%      18.9    32.4    11.4     8.7    91.8     0.3    91.9
+50%      28.1    44.8    16.6    11.1   122.9     0.5   134.1
+75%      41.5    60.5    26.6    14.2   142.6     0.8   163.9
+max     137.0   139.6    78.9    38.8   210.0     1.7   313.1
+
+===== 03_eda/eda.py =====
+saved 01_aqi_timeseries.png
+saved 02_pollutant_timeseries.png
+saved 03_monthly_seasonality.png
+saved 04_prominent_pollutant_and_categories.png
+saved 05_year_over_year.png
+saved 06_stl_decomposition.png
+saved 07_acf_pacf.png
+saved 08_correlation_heatmap.png
+saved 09_weather_vs_aqi.png
+saved 10_wind_direction.png
+saved 11_fires.png
+saved 12_diwali_effect.png
+saved 13_day_of_week.png
+saved 14_predictability_horizon.png
+saved 15_era5_vs_nasa_power.png
+{
+  "prominent_pollutant_days": {
+    "o3": 1551,
+    "pm2_5": 39,
+    "pm10": 2
+  },
+  "category_days": {
+    "Good": 20,
+    "Satisfactory": 456,
+    "Moderate": 1015,
+    "Poor": 99,
+    "Very Poor": 2,
+    "Severe": 0
+  },
+  "stl_variance_explained": {
+    "seasonal": 0.631,
+    "trend_slope_aqi_per_year": 4.56
+  },
+  "aqi_autocorrelation": {
+    "1": 0.844,
+    "2": 0.735,
+    "3": 0.688,
+    "5": 0.642,
+    "7": 0.595,
+    "10": 0.567,
+    "15": 0.519,
+    "20": 0.484,
+    "30": 0.412,
+    "60": 0.047,
+    "365": 0.567
+  },
+  "spearman_with_aqi": {
+    "rh_mean": -0.68,
+    "precip_sum": -0.65,
+    "wind_mean": -0.61,
+    "dewpoint_mean": -0.61,
+    "cloud_mean": -0.59,
+    "wind_max": -0.45,
+    "temp_mean": 0.09,
+    "radiation_sum": 0.36,
+    "so2": 0.46,
+    "pressure_mean": 0.48,
+    "pm10": 0.49,
+    "no2": 0.58,
+    "fires_100km": 0.58,
+    "pm2_5": 0.63,
+    "co_8h": 0.68,
+    "temp_range": 0.69,
+    "o3_8h": 0.99
+  },
+  "fires_within_100km_per_year": {
+    "2022": 2936,
+    "2023": 3088,
+    "2024": 3191,
+    "2025": 3497
+  },
+  "fires_within_25km_per_year": {
+    "2022": 174,
+    "2023": 203,
+    "2024": 236,
+    "2025": 277
+  },
+  "diwali_pm25_uplift_pct": 10.8,
+  "climatology_corr": 0.806,
+  "era5_vs_nasa_power_r": {
+    "temp_mean": 0.95,
+    "rh_mean": 0.884,
+    "precip_sum": 0.802,
+    "wind_mean": 0.896
+  }
+}
+
+===== 04_feature_engineering/build_features.py =====
+group
+A. recent weather (known at t)                       29
+A. target history (known at t)                       21
+A. other pollutants (known at t)                     16
+B. target-day calendar (always known)                12
+C. target-day weather (NWP forecast at inference)    11
+D. satellite fires (known at t, archive to 2025)      6
+meta                                                  1
+Name: count, dtype: int64
+                           h1  ...                                              group
+t_wx_temp_range         0.692  ...  C. target-day weather (NWP forecast at inference)
+t_wx_rh_mean           -0.679  ...  C. target-day weather (NWP forecast at inference)
+t_wx_precip_sum        -0.653  ...  C. target-day weather (NWP forecast at inference)
+t_wx_wind_mean         -0.611  ...  C. target-day weather (NWP forecast at inference)
+y_lastyear_mean15       0.694  ...                     A. target history (known at t)
+t_wx_dewpoint_mean     -0.606  ...  C. target-day weather (NWP forecast at inference)
+y_ewm7                  0.824  ...                     A. target history (known at t)
+t_wx_cloud_mean        -0.587  ...  C. target-day weather (NWP forecast at inference)
+y_mean7                 0.788  ...                     A. target history (known at t)
+o3_8h_mean7             0.793  ...                   A. other pollutants (known at t)
+y_mean14                0.750  ...                     A. target history (known at t)
+y_mean3                 0.826  ...                     A. target history (known at t)
+o3_8h_lag0              0.866  ...                   A. other pollutants (known at t)
+y_lag0                  0.866  ...                     A. target history (known at t)
+wx_dewpoint_mean_mean7 -0.619  ...                     A. recent weather (known at t)
+
+[15 rows x 4 columns]
+
+===== 05_modeling/train_evaluate.py =====
+=== 1. LightGBM tuning on validation (h = 1, 7, 15) ===
+{
+ "aqi": {
+  "num_leaves": 31,
+  "learning_rate": 0.01,
+  "n_estimators": 1200,
+  "min_child_samples": 30
+ },
+ "pm2_5": {
+  "num_leaves": 15,
+  "learning_rate": 0.01,
+  "n_estimators": 1200,
+  "min_child_samples": 10
+ }
+}
+=== 2. Model comparison on validation ===
+aqi AR+calendar done
+aqi AR+calendar+weather done
+pm2_5 AR+calendar done
+pm2_5 AR+calendar+weather done
+                                            MAE  ...  cat_f1_macro
+target features            model                 ...              
+aqi    AR+calendar         Climatology   19.925  ...         0.438
+                           LightGBM      21.261  ...         0.429
+                           Persistence   25.845  ...         0.404
+                           RandomForest  19.976  ...         0.438
+                           Ridge         22.225  ...         0.446
+                           XGBoost       20.757  ...         0.435
+       AR+calendar+weather Climatology   19.925  ...         0.438
+                           LightGBM      13.035  ...         0.434
+                           Persistence   25.845  ...         0.404
+                           RandomForest  13.827  ...         0.436
+                           Ridge         16.672  ...         0.469
+                           XGBoost       13.556  ...         0.436
+pm2_5  AR+calendar         Climatology   10.683  ...         0.358
+                           LightGBM      10.531  ...         0.427
+                           Persistence   12.649  ...         0.361
+                           RandomForest  10.546  ...         0.384
+                           Ridge         10.854  ...         0.430
+                           XGBoost       10.619  ...         0.427
+       AR+calendar+weather Climatology   10.683  ...         0.358
+                           LightGBM       9.229  ...         0.496
+                           Persistence   12.649  ...         0.361
+                           RandomForest   9.477  ...         0.435
+                           Ridge         10.033  ...         0.450
+                           XGBoost        9.413  ...         0.483
+
+[24 rows x 5 columns]
+=== 3. Fire-feature ablation ===
+                 MAE    RMSE     R2  cat_accuracy
+target fires                                     
+aqi    False  13.035  17.560  0.819         0.858
+       True   12.994  17.559  0.819         0.859
+pm2_5  False   9.229  12.741  0.484         0.743
+       True    9.392  13.050  0.458         0.742
+Selected (lowest mean validation MAE): {('aqi', 'AR+calendar'): 'RandomForest', ('aqi', 'AR+calendar+weather'): 'LightGBM', ('pm2_5', 'AR+calendar'): 'LightGBM', ('pm2_5', 'AR+calendar+weather'): 'LightGBM'}
+=== 5. Held-out test 2026 ===
+aqi AR+calendar done
+aqi AR+calendar+weather done
+pm2_5 AR+calendar done
+pm2_5 AR+calendar+weather done
+                                            MAE  ...  cat_within_1
+target features            model                 ...              
+aqi    AR+calendar         Climatology   24.152  ...         0.994
+                           LightGBM      25.073  ...         0.993
+                           Persistence   30.586  ...         0.986
+                           RandomForest  23.572  ...         0.994
+                           Ridge         24.520  ...         0.993
+                           XGBoost       24.746  ...         0.994
+       AR+calendar+weather Climatology   24.152  ...         0.994
+                           LightGBM      17.179  ...         0.994
+                           Persistence   30.586  ...         0.986
+                           RandomForest  17.806  ...         0.994
+                           Ridge         19.457  ...         0.994
+                           XGBoost       17.171  ...         0.994
+pm2_5  AR+calendar         Climatology    9.096  ...         0.991
+                           LightGBM       9.005  ...         0.990
+                           Persistence   11.650  ...         0.969
+                           RandomForest   8.876  ...         0.992
+                           Ridge         10.442  ...         0.972
+                           XGBoost        9.115  ...         0.989
+       AR+calendar+weather Climatology    9.096  ...         0.991
+                           LightGBM       8.109  ...         0.993
+                           Persistence   11.650  ...         0.969
+                           RandomForest   8.206  ...         0.992
+                           Ridge          9.362  ...         0.975
+                           XGBoost        8.147  ...         0.993
+
+[24 rows x 11 columns]
+done
+
+===== 05_modeling/realistic_weather_evaluation.py =====
+aqi done
+pm2_5 done
+weather_input  Climatological weather  NWP forecast  Oracle (observed weather)
+target h                                                                      
+aqi    1                        18.38         15.50                      14.90
+       2                        22.15         18.13                      17.23
+       3                        23.01         19.18                      17.55
+       4                        23.09         19.44                      17.46
+       5                        23.01         19.66                      17.20
+       6                        22.73         20.26                      16.89
+       7                        23.65         21.06                      17.43
+       8                        23.61           NaN                      17.39
+       9                        23.88           NaN                      17.38
+       10                       23.42           NaN                      17.15
+       11                       23.44           NaN                      17.21
+       12                       23.39           NaN                      17.28
+       13                       23.10           NaN                      17.14
+       14                       23.25           NaN                      17.70
+       15                       23.57           NaN                      17.77
+pm2_5  1                         6.74          6.07                       5.86
+       2                         9.36          8.18                       7.77
+       3                        10.02          8.73                       8.31
+       4                        10.17          9.19                       8.42
+       5                        10.25          9.11                       8.57
+       6                        10.09          9.17                       8.43
+       7                         9.99          9.03                       8.27
+       8                        10.06           NaN                       8.23
+       9                        10.08           NaN                       8.34
+       10                       10.05           NaN                       8.33
+       11                        9.99           NaN                       8.32
+       12                        9.87           NaN                       8.31
+       13                        9.79           NaN                       8.17
+       14                        9.86           NaN                       8.21
+       15                        9.89           NaN                       8.09
+
+===== 06_forecast/forecast_next_15_days.py =====
+Origin (last observed day): 2026-12-13
+      date  horizon_days  aqi_forecast  aqi_low80  aqi_high80 aqi_category  pm2_5_forecast weather_input                     confidence  cams_own_forecast_aqi
+2026-12-14             1         132.8      110.2       146.8     Moderate            35.2           NWP    validated (NWP lead <= 7 d)                  123.2
+2026-12-15             2         150.9      127.9       169.1     Moderate            38.6           NWP    validated (NWP lead <= 7 d)                  132.9
+2026-12-16             3         164.7      141.6       180.0     Moderate            42.9           NWP    validated (NWP lead <= 7 d)                  167.3
+2026-12-17             4         154.8      131.7       168.3     Moderate            37.2           NWP    validated (NWP lead <= 7 d)                  148.5
+2026-12-18             5         145.8      119.6       160.0     Moderate            31.5           NWP    validated (NWP lead <= 7 d)                  156.9
+2026-12-19             6         146.1      119.2       165.8     Moderate            33.7           NWP    validated (NWP lead <= 7 d)                    NaN
+2026-12-20             7         152.2      126.3       169.3     Moderate            41.3           NWP    validated (NWP lead <= 7 d)                    NaN
+2026-12-21             8         153.2      128.0       168.6     Moderate            48.0           NWP seasonal guidance (lead > 7 d)                    NaN
+2026-12-22             9         132.9      106.2       148.5     Moderate            43.5           NWP seasonal guidance (lead > 7 d)                    NaN
+2026-12-23            10         142.2      114.0       156.5     Moderate            47.6           NWP seasonal guidance (lead > 7 d)                    NaN
+2026-12-24            11         154.1      125.0       168.4     Moderate            47.3           NWP seasonal guidance (lead > 7 d)                    NaN
+2026-12-25            12         157.5      135.5       172.7     Moderate            53.8           NWP seasonal guidance (lead > 7 d)                    NaN
+2026-12-26            13         160.9      136.5       175.8     Moderate            54.9           NWP seasonal guidance (lead > 7 d)                    NaN
+2026-12-27            14         152.1      127.9       168.0     Moderate            58.1           NWP seasonal guidance (lead > 7 d)                    NaN
+2026-12-28            15         135.7      113.2       148.9     Moderate            58.1           NWP seasonal guidance (lead > 7 d)                    NaN

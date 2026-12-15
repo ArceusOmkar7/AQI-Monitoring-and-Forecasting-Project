@@ -1,0 +1,193 @@
+{
+  "rera_user_file": {
+    "projects": 770,
+    "approved_range": [
+      "2023-04-05",
+      "2026-12-05"
+    ],
+    "bhayli_projects": 60,
+    "bhayli_rank_by_area": 1,
+    "bhayli_share_%": 7.8,
+    "projects_without_area": 149,
+    "bhayli_property_types": {
+      "Residential/Group Housing": 28,
+      "Mixed Development": 25,
+      "Commercial": 7
+    }
+  },
+  "gujrera_team_file": {
+    "projects": 2956,
+    "pin_391410_projects": 211,
+    "pin_391410_rank": 1,
+    "active_bhayli_2017_01": 73,
+    "active_bhayli_2026_12": 87,
+    "bhayli_share_of_city_active_2026_%": 7.3
+  },
+  "ground_signature": {
+    "median_pm10_to_pm25_ratio": 2.09,
+    "prominent_pollutant_days": {
+      "co": 159,
+      "pm10": 78,
+      "pm2_5": 51
+    },
+    "days_pm10_above_naaqs_100": 84,
+    "days_pm25_above_naaqs_60": 60,
+    "days_with_pm10": 288,
+    "pm10_peak_hours": [
+      21,
+      20,
+      22
+    ],
+    "no2_peak_hours": [
+      21,
+      22,
+      20
+    ]
+  },
+  "vehicles": {
+    "annualised_total_2017": 125566,
+    "annualised_total_2025": 146024,
+    "ev_share_2019_%": 0.1,
+    "ev_share_2022_%": 4.6,
+    "ev_share_2025_%": 5.3,
+    "ev_share_2026_%": 8.8,
+    "diesel_share_2017_%": 11.1,
+    "diesel_share_2026_%": 9.4,
+    "months_2026": 9
+  },
+  "roads_industry": {
+    "road_density": {
+      "within_3km": {
+        "major_road_km_per_km2": 1.28,
+        "all_road_km_per_km2": 17.23,
+        "construction_road_km": 0.19
+      },
+      "within_5km": {
+        "major_road_km_per_km2": 1.43,
+        "all_road_km_per_km2": 16.23,
+        "construction_road_km": 0.2
+      },
+      "city_box_average": {
+        "major_road_km_per_km2": 0.89,
+        "all_road_km_per_km2": 7.59
+      }
+    },
+    "industrial_polygons_within_5km": 3,
+    "industrial_polygons_within_10km": 27,
+    "nearest_industrial_km": 3.74,
+    "nearest_named_industrial": [
+      [
+        "Food Storage Depot",
+        6.0
+      ],
+      [
+        "Shree Umiya Industries",
+        7.0
+      ],
+      [
+        "Bombardian",
+        7.5
+      ],
+      [
+        "Indu Nissan Oxo Chemical Industries Ltd.",
+        8.8
+      ],
+      [
+        "Gujarat State Fertilizers & Chemicals Ltd.",
+        9.2
+      ]
+    ]
+  },
+  "land_cover": {
+    "built_share_2017_%": 24.6,
+    "built_share_2026_%": 31.6,
+    "tree_share_2017_%": 13.4,
+    "tree_share_2026_%": 17.2,
+    "crop_share_2017_%": 56.3,
+    "crop_share_2026_%": 45.9,
+    "dry_season_ndvi_by_year": {
+      "2017": 0.414,
+      "2018": 0.421,
+      "2019": 0.404,
+      "2020": 0.428,
+      "2021": 0.417,
+      "2022": 0.429,
+      "2023": 0.426,
+      "2024": 0.421,
+      "2025": 0.429,
+      "2026": 0.424
+    },
+    "nightlight_2017": 6.9,
+    "nightlight_2025": 11.06
+  },
+  "burning": {
+    "source": "ISRO Bhuvan (NRSC) Disaster Services, JPSS-1 VIIRS 375 m",
+    "years_used": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "fires_100km_by_year": {
+      "2019": 781,
+      "2020": 625,
+      "2021": 1223,
+      "2022": 479,
+      "2023": 615,
+      "2024": 552,
+      "2025": 1118,
+      "2026": 1573
+    },
+    "fires_25km_by_year": {
+      "2019": 0,
+      "2020": 1,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 22,
+      "2026": 68
+    },
+    "fires_10km_by_year": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 9,
+      "2026": 14
+    },
+    "peak_months_100km": [
+      3,
+      4,
+      5
+    ],
+    "caveat": "forest-fire product: ~no detections within 25 km before 2025; local burning not measurable"
+  },
+  "tenders": {
+    "total": 347,
+    "by_category": {
+      "water": 181,
+      "drainage": 75,
+      "other": 32,
+      "building": 17,
+      "street_light": 13,
+      "garden": 12,
+      "road": 10,
+      "solid_waste": 7
+    },
+    "by_zone": {
+      "unknown": 170,
+      "East": 71,
+      "North": 49,
+      "West": 46,
+      "South": 11
+    },
+    "mentions_bhayli": 6
+  }
+}

@@ -1,0 +1,22 @@
+fetched_at,station,last_update,latitude,longitude,pollutant_id,subindex_min,subindex_max,subindex_avg
+2026-12-14T22:14:33,"Bapunagar, Vadodara - Nexteng Enviro",14-12-2026 21:00:00,22.320153,73.216285,NH3,3,5,4
+2026-12-14T22:14:33,"Bapunagar, Vadodara - Nexteng Enviro",14-12-2026 21:00:00,22.320153,73.216285,PM10,31,106,72
+2026-12-14T22:14:33,"Bapunagar, Vadodara - Nexteng Enviro",14-12-2026 21:00:00,22.320153,73.216285,NO2,14,16,15
+2026-12-14T22:14:33,"Bapunagar, Vadodara - Nexteng Enviro",14-12-2026 21:00:00,22.320153,73.216285,SO2,13,14,14
+2026-12-14T22:14:33,"Bapunagar, Vadodara - Nexteng Enviro",14-12-2026 21:00:00,22.320153,73.216285,CO,95,98,96
+2026-12-14T22:14:33,"Bapunagar, Vadodara - Nexteng Enviro",14-12-2026 21:00:00,22.320153,73.216285,PM2.5,18,196,82
+2026-12-14T22:14:33,"Bapunagar, Vadodara - Nexteng Enviro",14-12-2026 21:00:00,22.320153,73.216285,OZONE,5,8,7
+2026-12-15T09:22:38,"Bapunagar, Vadodara - Nexteng Enviro",15-12-2026 08:00:00,22.320153,73.216285,CO,96,101,98
+2026-12-15T09:22:38,"Bapunagar, Vadodara - Nexteng Enviro",15-12-2026 08:00:00,22.320153,73.216285,PM10,31,98,68
+2026-12-15T09:22:38,"Bapunagar, Vadodara - Nexteng Enviro",15-12-2026 08:00:00,22.320153,73.216285,NO2,14,17,15
+2026-12-15T09:22:38,"Bapunagar, Vadodara - Nexteng Enviro",15-12-2026 08:00:00,22.320153,73.216285,OZONE,5,6,6
+2026-12-15T09:22:38,"Bapunagar, Vadodara - Nexteng Enviro",15-12-2026 08:00:00,22.320153,73.216285,PM2.5,18,132,77
+2026-12-15T09:22:38,"Bapunagar, Vadodara - Nexteng Enviro",15-12-2026 08:00:00,22.320153,73.216285,NH3,3,5,4
+2026-12-15T09:22:38,"Bapunagar, Vadodara - Nexteng Enviro",15-12-2026 08:00:00,22.320153,73.216285,SO2,13,14,14
+2026-12-15T13:43:48,"Bapunagar, Vadodara - Nexteng Enviro",15-12-2026 12:00:00,22.320153,73.216285,OZONE,5,10,6
+2026-12-15T13:43:48,"Bapunagar, Vadodara - Nexteng Enviro",15-12-2026 12:00:00,22.320153,73.216285,PM2.5,18,174,82
+2026-12-15T13:43:48,"Bapunagar, Vadodara - Nexteng Enviro",15-12-2026 12:00:00,22.320153,73.216285,NH3,3,5,4
+2026-12-15T13:43:48,"Bapunagar, Vadodara - Nexteng Enviro",15-12-2026 12:00:00,22.320153,73.216285,CO,96,101,99
+2026-12-15T13:43:48,"Bapunagar, Vadodara - Nexteng Enviro",15-12-2026 12:00:00,22.320153,73.216285,PM10,31,99,70
+2026-12-15T13:43:48,"Bapunagar, Vadodara - Nexteng Enviro",15-12-2026 12:00:00,22.320153,73.216285,NO2,14,18,15
+2026-12-15T13:43:48,"Bapunagar, Vadodara - Nexteng Enviro",15-12-2026 12:00:00,22.320153,73.216285,SO2,13,14,14

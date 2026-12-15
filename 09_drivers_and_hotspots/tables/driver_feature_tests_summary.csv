@@ -1,0 +1,9 @@
+target,features,val_MAE,test_MAE
+aqi,+ BLH,12.338,16.994
+aqi,+ BLH + slow,12.567,16.864
+aqi,+ slow drivers,12.566,17.005
+aqi,baseline (phase 5),12.497,16.913
+pm2_5,+ BLH,8.197,7.59
+pm2_5,+ BLH + slow,8.232,7.614
+pm2_5,+ slow drivers,8.475,7.556
+pm2_5,baseline (phase 5),8.298,7.632

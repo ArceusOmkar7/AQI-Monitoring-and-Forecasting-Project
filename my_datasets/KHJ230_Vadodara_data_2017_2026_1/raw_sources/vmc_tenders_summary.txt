@@ -1,0 +1,65 @@
+VMC awarded tenders on nProcure: 347 rows (tender IDs 7793–369224)
+Note: the public list has no award date, value or bidder; year comes from the IFB/title (financial year).
+
+By financial year:
+financial_year
+2023-24    143
+2024-25     74
+2025-26     97
+2026-27     26
+unknown      7
+
+By category:
+category
+water           181
+drainage         75
+other            32
+building         17
+street_light     13
+garden           12
+road             10
+solid_waste       7
+
+By sub-department:
+sub_department
+Water Works Project                              187
+Storm Water Drainage Project (VMSS)- Vadodara     72
+Vadodara Mahanagar Seva Sadan                     55
+Water works (Ele/Mech)                            13
+STREET LIGHT                                       6
+SOLID WASTE MANAGEMENT                             5
+Road Project Department                            5
+BUILDING PROJECT DEPARTMENT - VMC                  3
+EAST ZONE - VMC                                    1
+
+Ward parsed: 133  Zone parsed: 176  Either: 201
+
+By zone:
+zones
+none     171
+East      71
+North     48
+West      46
+South     11
+
+By ward (count of tenders naming each ward):
+1      6
+2      8
+3      5
+4     16
+5     15
+6      8
+7      6
+8      9
+9     10
+10     6
+11     5
+12     5
+13     6
+14     5
+15    18
+16     1
+17     3
+19     1
+
+Titles with Gujarati text: 0

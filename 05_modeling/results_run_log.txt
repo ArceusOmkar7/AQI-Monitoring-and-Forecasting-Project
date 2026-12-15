@@ -1,0 +1,90 @@
+=== 1. LightGBM tuning on validation (h = 1, 7, 15) ===
+{
+ "aqi": {
+  "num_leaves": 31,
+  "learning_rate": 0.01,
+  "n_estimators": 1200,
+  "min_child_samples": 30
+ },
+ "pm2_5": {
+  "num_leaves": 15,
+  "learning_rate": 0.01,
+  "n_estimators": 1200,
+  "min_child_samples": 10
+ }
+}
+=== 2. Model comparison on validation ===
+aqi AR+calendar done
+aqi AR+calendar+weather done
+pm2_5 AR+calendar done
+pm2_5 AR+calendar+weather done
+                                            MAE  ...  cat_f1_macro
+target features            model                 ...              
+aqi    AR+calendar         Climatology   19.925  ...         0.438
+                           LightGBM      21.261  ...         0.429
+                           Persistence   25.845  ...         0.404
+                           RandomForest  19.976  ...         0.438
+                           Ridge         22.225  ...         0.446
+                           XGBoost       20.757  ...         0.435
+       AR+calendar+weather Climatology   19.925  ...         0.438
+                           LightGBM      13.035  ...         0.434
+                           Persistence   25.845  ...         0.404
+                           RandomForest  13.827  ...         0.436
+                           Ridge         16.672  ...         0.469
+                           XGBoost       13.556  ...         0.436
+pm2_5  AR+calendar         Climatology   10.683  ...         0.358
+                           LightGBM      10.531  ...         0.427
+                           Persistence   12.649  ...         0.361
+                           RandomForest  10.546  ...         0.384
+                           Ridge         10.854  ...         0.430
+                           XGBoost       10.619  ...         0.427
+       AR+calendar+weather Climatology   10.683  ...         0.358
+                           LightGBM       9.229  ...         0.496
+                           Persistence   12.649  ...         0.361
+                           RandomForest   9.477  ...         0.435
+                           Ridge         10.033  ...         0.450
+                           XGBoost        9.413  ...         0.483
+
+[24 rows x 5 columns]
+=== 3. Fire-feature ablation ===
+                 MAE    RMSE     R2  cat_accuracy
+target fires                                     
+aqi    False  13.035  17.560  0.819         0.858
+       True   12.994  17.559  0.819         0.859
+pm2_5  False   9.229  12.741  0.484         0.743
+       True    9.392  13.050  0.458         0.742
+Selected (lowest mean validation MAE): {('aqi', 'AR+calendar'): 'RandomForest', ('aqi', 'AR+calendar+weather'): 'LightGBM', ('pm2_5', 'AR+calendar'): 'LightGBM', ('pm2_5', 'AR+calendar+weather'): 'LightGBM'}
+=== 5. Held-out test 2026 ===
+aqi AR+calendar done
+aqi AR+calendar+weather done
+pm2_5 AR+calendar done
+pm2_5 AR+calendar+weather done
+                                            MAE  ...  cat_within_1
+target features            model                 ...              
+aqi    AR+calendar         Climatology   24.152  ...         0.994
+                           LightGBM      25.073  ...         0.993
+                           Persistence   30.586  ...         0.986
+                           RandomForest  23.572  ...         0.994
+                           Ridge         24.520  ...         0.993
+                           XGBoost       24.746  ...         0.994
+       AR+calendar+weather Climatology   24.152  ...         0.994
+                           LightGBM      17.179  ...         0.994
+                           Persistence   30.586  ...         0.986
+                           RandomForest  17.806  ...         0.994
+                           Ridge         19.457  ...         0.994
+                           XGBoost       17.171  ...         0.994
+pm2_5  AR+calendar         Climatology    9.096  ...         0.991
+                           LightGBM       9.005  ...         0.990
+                           Persistence   11.650  ...         0.969
+                           RandomForest   8.876  ...         0.992
+                           Ridge         10.442  ...         0.972
+                           XGBoost        9.115  ...         0.989
+       AR+calendar+weather Climatology    9.096  ...         0.991
+                           LightGBM       8.109  ...         0.993
+                           Persistence   11.650  ...         0.969
+                           RandomForest   8.206  ...         0.992
+                           Ridge          9.362  ...         0.975
+                           XGBoost        8.147  ...         0.993
+
+[24 rows x 11 columns]
+done

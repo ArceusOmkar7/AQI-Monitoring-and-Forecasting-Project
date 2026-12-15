@@ -1,0 +1,17 @@
+{
+  "rows": 1593,
+  "start": "2022-08-05",
+  "end": "2026-12-14",
+  "missing_per_column": {
+    "fires_25km": 32,
+    "fires_100km": 32
+  },
+  "aqi_missing_days": [],
+  "fires_coverage": [
+    "2018-12-19",
+    "2026-11-29"
+  ],
+  "fire_days_missing_in_period": 32,
+  "hourly_aq_rows": 38232,
+  "hourly_weather_rows": 38232
+}

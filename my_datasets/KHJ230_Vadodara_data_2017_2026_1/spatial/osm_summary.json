@@ -1,0 +1,30 @@
+{
+ "road_km_by_type": {
+  "primary": 366.95,
+  "trunk": 159.98,
+  "trunk_link": 3.48,
+  "secondary": 186.37,
+  "tertiary": 738.64,
+  "residential": 3238.59,
+  "unclassified": 688.59,
+  "service": 980.3,
+  "track": 498.26,
+  "motorway_link": 17.47,
+  "motorway": 112.03,
+  "living_street": 0.61,
+  "footway": 5.96,
+  "primary_link": 5.48,
+  "tertiary_link": 0.78,
+  "steps": 0.34,
+  "pedestrian": 0.43,
+  "bridleway": 0.08,
+  "path": 4.88,
+  "secondary_link": 0.66,
+  "proposed": 3.18,
+  "services": 2.92,
+  "road": 0.1,
+  "construction": 29.3
+ },
+ "buildings": 45737,
+ "industrial_polygons": 90
+}
