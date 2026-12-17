@@ -456,9 +456,9 @@ dialog.chat::backdrop { background: var(--g7); }
 .msg .body hr { border: 0; border-top: 1px solid var(--g3); margin: 12px 0; }
 .msg .body ul + p, .msg .body ol + p, .msg .body .table-wrap + p { margin-top: 10px; }
 
-/* ---------------------------------------------------------------- phone menu */
+/* ---------------------------------------------------------------- menu (the six tabs need ~1340 px; below that they open from a menu button) */
 .menu-btn { display: none; }
-@media (max-width: 760px) {
+@media (max-width: 1360px) {
   .topbar { grid-template-columns: 1fr auto auto; }
   .brand { grid-column: 1; grid-row: 1; border-bottom: 0; padding: 10px 14px; }
   .brand .slash { width: 20px; height: 20px; }

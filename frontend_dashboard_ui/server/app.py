@@ -80,6 +80,17 @@ CATS = [(50, "Good"), (100, "Satisfactory"), (200, "Moderate"), (300, "Poor"), (
 app = FastAPI(title="KHJ230 AQI dashboard", docs_url="/api/docs", redoc_url=None)
 
 
+@app.middleware("http")
+async def revalidate_static(request: Request, call_next):
+    """Make browsers re-check the page, CSS and JS on every load (cheap 304 if unchanged),
+    so a deploy is never shown as new HTML with a stale cached stylesheet."""
+    response = await call_next(request)
+    path = request.url.path
+    if path == "/" or path.endswith((".html", ".css", ".js")):
+        response.headers["Cache-Control"] = "no-cache"
+    return response
+
+
 # ------------------------------------------------------------------ helpers
 def clean(v):
     if v is None:
